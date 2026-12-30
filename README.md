@@ -5,19 +5,13 @@
 </picture>
 
 <p align="center">
-  <a href="https://yashpandit.dev"><strong>Portfolio ↗</strong></a> &nbsp;·&nbsp;
   <a href="https://www.linkedin.com/in/yashpandit09/"><strong>LinkedIn ↗</strong></a> &nbsp;·&nbsp;
-  <a href="mailto:yash.pandit@universalai.in"><strong>Email</strong></a> &nbsp;·&nbsp;
+  <a href="mailto:yash.pandit@universalai.in"><strong>yash.pandit@universalai.in</strong></a> &nbsp;·&nbsp;
+  <a href="mailto:work.yashpandit@gmail.com"><strong>work.yashpandit@gmail.com</strong></a> &nbsp;·&nbsp;
   Thane / Mumbai, India
 </p>
 
 B.Tech student (2028) at Universal Ai University, Mumbai. Recently an **AI Enablement Intern at Adler's Den**, where I shipped two AI platforms to production and automated monthly GST reconciliation. I care about software that works outside a notebook — clear impact for the people using it, honest evaluation and guardrails underneath.
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/outcomes-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/outcomes-light.svg" />
-  <img alt="Selected outcomes: 2-3 days to under 30s competitor benchmarking, 68% B2B contact resolution, 11.5-12.1% Oct-Nov state MSE reduction, under 2 min GST reconciliation" src="./assets/outcomes-dark.svg" width="100%" />
-</picture>
 
 ---
 
@@ -37,8 +31,31 @@ Helps farmers and planners in Odisha see **how early weather can improve a rice 
 
 </details>
 
-#### 2. [Adler's Den Intelligence Suite](https://github.com/YashPandit09/adlers-den-intelligence-suite) &nbsp;·&nbsp; [Interactive Demo ↗](https://yashpandit09.github.io/adlers-den-intelligence-suite/)
-**Internship showcase.** Two tools built for a Mumbai confectionery brand: instant **competitor price benchmarking** (`2–3 days → <30s`, `18.4s` measured) and **B2B corporate lead outreach** (`68%` contact resolution, `10/10` mail-tester score). Public edition runs in your browser on fictional demo data.
+#### 2. Aegis Protocol *(Top 10, Mumbai Hacks · publishing soon)*
+Grounded multi-agent misinformation defense and stock-anomaly watchdog built to check viral claims against retrieved evidence before assigning a confidence-capped verdict.
+
+<details>
+<summary>Under the hood (engineering notes)</summary>
+
+- **Architecture:** FastAPI multi-agent pipeline with evidence-capped LLM verdicts, prompt-injection delimiter neutralization, and XSS/SRI hardening.
+- **Verification:** `194` pytest tests, `20/21` eval accuracy, `22/22` live Supabase end-to-end checks, hash-locked requirements, CI (`ruff`, `pip-audit`), and a non-root Dockerfile.
+- **Status:** Repository link will be added once published publicly.
+
+</details>
+
+#### 3. [Gridium Protocol (Live AI Hackathon)](https://github.com/YashPandit09/Live-Ai)
+Neighborhood peer-to-peer solar trading prototype with a 3D live dashboard, dynamic AI fee balancing, and privacy-preserving energy-surplus proofs.
+
+<details>
+<summary>Under the hood (engineering notes)</summary>
+
+- **Architecture:** ERC-1155 constant-product AMM (`AegisAMM.sol`), PyTorch DDPG fee-control agent (`7D` state → `[0.1%, 5.0%]` fee), Circom 2.0 surplus-proof circuit (`energy_proof.circom`), Node.js Socket.io gateway, and React + Three.js 3D UI.
+- **Prototype boundaries:** On-chain `EnergyProofVerifier.sol` defaults to a development mock until `build.sh` compiles the Circom circuit, and `ai-engine/main.py` initializes an untrained actor unless `train_agent.py` weights are present.
+
+</details>
+
+#### 4. [Adler's Den Intelligence Suite (Internship)](https://github.com/YashPandit09/adlers-den-intelligence-suite) &nbsp;·&nbsp; [Interactive Demo ↗](https://yashpandit09.github.io/adlers-den-intelligence-suite/)
+Two tools built during my **AI Enablement Internship**: instant **competitor price benchmarking** (`2–3 days → <30s`, `18.4s` measured) and **B2B corporate lead outreach** (`68%` contact resolution, `10/10` mail-tester score). Public edition runs in your browser on fictional demo data.
 
 <details>
 <summary>Under the hood (engineering notes)</summary>
@@ -49,35 +66,11 @@ Helps farmers and planners in Odisha see **how early weather can improve a rice 
 
 </details>
 
-#### 3. [Portfolio Analytics Agent (`Yash_PLCapital`)](https://github.com/YashPandit09/Yash_PLCapital)
-Ask plain-English questions about an investment portfolio and get **verified numbers back** — without worrying about an AI inventing calculations.
-
-<details>
-<summary>Under the hood (engineering notes)</summary>
-
-- Multi-tool agent using **Gemini 2.5 Flash**, in-memory SQLite, and a Streamlit UI.
-- Routes queries between an NL-to-SQL tool (guarded by a SQL safety validator + `EXPLAIN` check) and a deterministic sector-exposure calculator, paired with an evaluation harness.
-
-</details>
-
-#### 4. [SpaceGen AI (`DL_MiniProject`)](https://github.com/YashPandit09/DL_MiniProject)
-Generates **valid, livable furniture layouts** for a room automatically — catching overlaps and blocked doors instead of just drawing pretty pictures.
-
-<details>
-<summary>Under the hood (engineering notes)</summary>
-
-- Conditional VAE proposes layouts, latent optimization repairs constraint violations, a deterministic rule checker verifies outputs, and a CNN evaluator ranks survivors across `500` test rooms (`3` seeds).
-- Trained checkpoints are committed so the Streamlit app runs from a fresh clone with no training step.
-
-</details>
-
-#### 5. [Gridium Protocol (`Live-Ai`)](https://github.com/YashPandit09/Live-Ai) &nbsp;·&nbsp; [Derm-X (`AcneSkinTags`)](https://github.com/YashPandit09/AcneSkinTags)
-- **Gridium Protocol:** Neighborhood peer-to-peer solar trading prototype with a 3D live dashboard, dynamic AI fee balancing, and privacy-preserving energy-surplus proofs (`PyTorch DDPG`, `Solidity`, `Circom`, `React`, `Three.js`, `WebSockets`).
-- **Derm-X:** Classifies `8` skin lesion categories (HAM10000 + Acne from DermNet) with visual heatmaps showing *where* the model looked (`PyTorch`, `MobileNetV2`, `Grad-CAM`).
+#### 5. Event Radar *(Coming soon)*
+Upcoming project — description, engineering notes, and repository link will be added soon.
 
 #### Also public
 - **[tally-gstr-reconciliation](https://github.com/YashPandit09/tally-gstr-reconciliation)** — Google Apps Script turning monthly Tally vs. GSTR-2A/2B reconciliation into a one-click `<2 min` workflow (2-pass matching, `₹1` rounding tolerance, ITC risk summary).
-- **[portfolio](https://github.com/YashPandit09/portfolio)** — Personal site built with Next.js 16 and interactive SVG system diagrams.
 
 ---
 
@@ -92,6 +85,6 @@ Generates **valid, livable furniture layouts** for a room automatically — catc
 <p align="center">
   <strong>Open to Summer 2027 internships</strong> in AI/ML, GenAI, or full-stack engineering.<br/>
   <a href="mailto:yash.pandit@universalai.in">yash.pandit@universalai.in</a> &nbsp;·&nbsp;
-  <a href="https://yashpandit.dev">yashpandit.dev</a> &nbsp;·&nbsp;
+  <a href="mailto:work.yashpandit@gmail.com">work.yashpandit@gmail.com</a> &nbsp;·&nbsp;
   <a href="https://www.linkedin.com/in/yashpandit09/">linkedin.com/in/yashpandit09</a>
 </p>
