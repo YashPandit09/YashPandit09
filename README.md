@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f766e,40:10b981,75:3b82f6,100:6366f1&height=220&section=header&text=Yash%20Pandit&fontSize=56&fontColor=fff&fontAlignY=36&desc=AI%20Engineer%20%C2%B7%20GenAI%2C%20Full-Stack%20%26%20Deployment&descSize=19&descAlignY=56&animation=fadeIn" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f766e,40:10b981,75:3b82f6,100:6366f1&height=220&section=header&text=Yash%20Pandit&fontSize=56&fontColor=fff&fontAlignY=36&desc=AI%20Engineer%20-%20GenAI,%20Full-Stack,%20Deployment&descSize=19&descAlignY=56&animation=fadeIn" width="100%" />
 </div>
 
 <div align="center">
@@ -231,7 +231,7 @@ class YashPandit:
 
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366f1,35:3b82f6,70:10b981,100:0f766e&height=130&section=footer&animation=fadeIn" width="100%" />
-  *Open to Summer 2027 internships · Building systems that ship and hold up under scrutiny*
+  <em>Open to Summer 2027 internships · Building systems that ship and hold up under scrutiny</em>
   <br/>
   <strong><a href="https://yashpandit.dev">yashpandit.dev</a></strong>
 </div>
