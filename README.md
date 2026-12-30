@@ -66,8 +66,17 @@ Two tools built during my **AI Enablement Internship**: instant **competitor pri
 
 </details>
 
-#### 5. Event Radar *(Coming soon)*
-Upcoming project — description, engineering notes, and repository link will be added soon.
+#### 5. [Event Radar — MaukaScout](https://github.com/YashPandit09/event-radar)
+Personal Android app that tracks **events and internships** in one place — with deadline reminders, a swipeable calendar, a conflict-aware weekly planner, and a home-screen widget.
+
+<details>
+<summary>Under the hood (engineering notes)</summary>
+
+- **Stack:** Kotlin, Jetpack Compose, Material 3, and Supabase (Postgres, Auth, RLS), built with Gradle (`v4.1.0`, JDK 21, R8 minification & resource shrinking).
+- **Reliability & Security:** AES-256-GCM Keystore token storage, `Mutex`-guarded token refresh, offline write queue with UTC conflict resolution, HTTPS-only network config, `allowBackup="false"`, and quiet-hours-aware WorkManager sync.
+- **QA:** Offline Android emulator test suite (zero internet permission), standalone Kotlin logic tests, and backend tests. Personal scouting profile and scheduled workflow remain private.
+
+</details>
 
 #### Also public
 - **[tally-gstr-reconciliation](https://github.com/YashPandit09/tally-gstr-reconciliation)** — Google Apps Script turning monthly Tally vs. GSTR-2A/2B reconciliation into a one-click `<2 min` workflow (2-pass matching, `₹1` rounding tolerance, ITC risk summary).
@@ -77,8 +86,8 @@ Upcoming project — description, engineering notes, and repository link will be
 ### Core Stack
 
 - **AI & ML:** Python · LightGBM · PyTorch · TensorFlow · TreeSHAP · Gemini · Groq
-- **Web & APIs:** React · TypeScript · Next.js · FastAPI · Node.js · Flask · Streamlit
-- **Data & Shipping:** PostgreSQL · SQLite · MongoDB · Docker · Render · Vercel · Playwright · GitHub Actions
+- **Web, Mobile & APIs:** React · TypeScript · Next.js · FastAPI · Node.js · Flask · Streamlit · Kotlin (Jetpack Compose)
+- **Data & Shipping:** PostgreSQL · Supabase · SQLite · MongoDB · Docker · Render · Vercel · Playwright · GitHub Actions
 
 ---
 
